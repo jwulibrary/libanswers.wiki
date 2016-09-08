@@ -12,5 +12,3 @@
 
 [Another list of lots of bootstrap resources](http://www.bootstraphero.com/the-big-badass-list-of-twitter-bootstrap-resources)
 
-
-[riot. A user interaction thingy. Better than using react or angular, probably still too much for our purposes anyway.](https://github.com/riot/riot)
