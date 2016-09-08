@@ -17,6 +17,7 @@
 
 ________________
 Notes on above
+
 [Card flip for "topic boxes"] (http://labs.mintchaos.com/flippant.js/)
 
 [Maybe this would help with the drop down thing in navigation somehow] (http://www.virtuosoft.eu/code/bootstrap-dropdown-hover/)
