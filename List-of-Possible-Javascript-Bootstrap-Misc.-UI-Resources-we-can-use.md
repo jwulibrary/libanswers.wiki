@@ -1,3 +1,5 @@
+## Maybe there is something we can use here for our topic boxes? Feel free to comment/add
+
 [javascript extensions for bootstrap on bootsnipp](http://bootsnipp.com/resources#7)
 
 [good for inspirations](http://uidb.io/)
