@@ -1,10 +1,10 @@
 (http://bootsnipp.com/resources#7)
 
-(http://uidb.io/)
+[good for inspirations](http://uidb.io/)
 
-(http://labs.mintchaos.com/flippant.js/)
+[cool little flippy thing](http://labs.mintchaos.com/flippant.js/)
 
-(https://github.com/riot/riot)
+[riot](https://github.com/riot/riot)
 
 (http://www.bootstraphero.com/the-big-badass-list-of-twitter-bootstrap-resources)
 
