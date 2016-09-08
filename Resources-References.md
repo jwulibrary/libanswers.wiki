@@ -1,9 +1,11 @@
-http://uidb.io/
+(http://bootsnipp.com/resources#7)
 
-http://labs.mintchaos.com/flippant.js/
+(http://uidb.io/)
 
-https://github.com/riot/riot
+(http://labs.mintchaos.com/flippant.js/)
 
-http://www.bootstraphero.com/the-big-badass-list-of-twitter-bootstrap-resources
+(https://github.com/riot/riot)
 
-https://startbootstrap.com/bootstrap-resources/
+(http://www.bootstraphero.com/the-big-badass-list-of-twitter-bootstrap-resources)
+
+(https://startbootstrap.com/bootstrap-resources/)
