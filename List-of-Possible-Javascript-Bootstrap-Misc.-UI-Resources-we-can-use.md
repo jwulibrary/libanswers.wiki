@@ -12,3 +12,4 @@
 
 [Another list of lots of bootstrap resources](http://www.bootstraphero.com/the-big-badass-list-of-twitter-bootstrap-resources)
 
+[Nice jquery plugin examples. Should be easy to implement if you think any are cool](http://www.creativebloq.com/jquery/top-jquery-plugins-6133175)
