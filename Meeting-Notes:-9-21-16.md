@@ -10,6 +10,7 @@
 - Split off Style content into CSS File                                                                    
 - Added a modal plugin to test  capability (remodal)
 
-## TODO (before next meeting)
+## Kelly/David discussion and TODO (before next meeting)
 - Add All Question topic links
-- Make separation between Questions more prominent.
+- Make separation between Questions more prominent (ideas: alternating stripes/bold, maybe bullets)
+- Add browse link/jump between image and fold
