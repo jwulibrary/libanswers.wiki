@@ -2,6 +2,8 @@
 - vs https://jwu-ri.libanswers.com/ 
 
 ## Overview
+-  kicked off by Joe to Kelly in August and we've been working on it since.
+- Iniitial inspiration was http://libanswers.fiu.edu/
 - informed by jwu.edu
 -other library faq pages (which ones?)
 - using backend of libanswers system via apis
