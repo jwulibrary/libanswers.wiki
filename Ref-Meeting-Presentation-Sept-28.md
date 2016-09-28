@@ -1,11 +1,10 @@
-- http://159.203.181.181:8000/libanswers-content.html 
-- vs https://jwu-ri.libanswers.com/ 
-
 ## Overview
 -  kicked off by Joe to Kelly in August and we've been working on it since.
 - Initial inspiration was http://libanswers.fiu.edu/
 - heavily informed by jwu.edu
 - Aiming for simplicity and to make the FAQ process more intuitive, leverage backend of libanswers system via apis
+- New: http://159.203.181.181:8000/libanswers-content.html (temporary dev server url, not working now, I'll switch it on at the meeting)
+- vs old: https://jwu-ri.libanswers.com/ 
 
 ## Features to highlight:
 - look/feel drawn from jwu.edu ("Browse button, header/footer, image, fonts and colors)
