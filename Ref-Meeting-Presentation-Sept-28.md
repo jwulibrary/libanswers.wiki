@@ -16,7 +16,8 @@
 
 ## Roadmap (possible roadblocks, release date??)
 - Next steps (subpages, libguides)
-- still to be done (small fixes, style tweaks, some functionality)
+- bugfixes (esp. with responsive)
+- style tweaks
 - making it work in the libanswers content system 
 - libanswers subpages, individual question pages (working on layout ideas now)
 - moving look to other services (LibCal, LibGuides)
