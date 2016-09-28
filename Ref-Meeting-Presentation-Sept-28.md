@@ -29,6 +29,7 @@
 
 ## Feedback
 - Target Audience, what can't change, problem this means to solve, etc
+- Goals: to make search front and center, to intuitively explain what this service is and how to use it, to better connnect with JWU brand,
 - Additions? Ways to differentiate from a home page?
 - What is missing?
 - Possible issues we have noted (our questions)
