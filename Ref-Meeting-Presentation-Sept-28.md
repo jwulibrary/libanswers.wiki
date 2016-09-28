@@ -5,6 +5,7 @@
 -  kicked off by Joe to Kelly in August and we've been working on it since.
 - Iniitial inspiration was http://libanswers.fiu.edu/
 - informed by jwu.edu
+- Aiming for simplicity and to make the FAQ process more intuitive 
 -other library faq pages (which ones?)
 - using backend of libanswers system via apis
 
@@ -27,5 +28,7 @@
 - Testing and feedback
 
 ## Feedback
-- Additions? Ways to differentiate?
+- Target Audience, what can't change, problem this means to solve, etc
+- Additions? Ways to differentiate from a home page?
+- What is missing?
 - Possible issues we have noted (our questions)
