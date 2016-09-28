@@ -23,10 +23,10 @@
 - libanswers subpages, individual question pages (working on layout ideas now)
 - moving look to other services (LibCal, LibGuides)
 - Testing and feedback
+- Launch before end of October?
 
 ## Feedback
-- Target Audience, what can't change, problem this means to solve, etc
-- Goals: to make search front and center, to intuitively explain what this service is and how to use it, to better connnect with JWU brand,
-- Additions? Ways to differentiate from a home page?
-- What is missing?
-- Possible issues we have noted (our questions)
+- Before feedback, mention target Audience, what can't change, problem this means to solve, etc
+- Also mention goals: to make search front and center, to intuitively explain what this service is and how to use it, to better connnect with JWU brand,
+- Ask for additions/relocations/etc.? Ways to differentiate from a home page?
+- Possible issues we have noted (our questions...what are our questions again?)
