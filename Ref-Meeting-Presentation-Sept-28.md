@@ -1,4 +1,5 @@
-- http://159.203.181.181:8000/libanswers-content.html
+- http://159.203.181.181:8000/libanswers-content.html 
+- vs https://jwu-ri.libanswers.com/ 
 ## Overview
 - informed by jwu.edu
 -other library faq pages (which ones?)
