@@ -2,3 +2,5 @@
 - informed by jwu.edu
 - Timeline (possible roadblocks, release date)
 - Next steps (subpages, libguides)
+- Feedback? Additions? Ways to differentiate?
+- Possible issues we have noted (our questions)
