@@ -4,6 +4,7 @@
 ## Overview
 - informed by jwu.edu
 -other library faq pages (which ones?)
+- using backend of libanswers system via apis
 
 ## Features to highlight:
 - look/feel drawn from jwu.edu ("Browse button, header/footer, image, fonts and colors)
