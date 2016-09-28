@@ -11,8 +11,13 @@
 - sliding boxes with flippy reveal
 - Randomly drawn questions from topics to enhance discovery of content
 
-## Timeline (possible roadblocks, release date)
+## Roadmap (possible roadblocks, release date??)
 - Next steps (subpages, libguides)
+- still to be done (small fixes, style tweaks, some functionality)
+- making it work in the libanswers content system 
+- libanswers subpages, individual question pages (working on layout ideas now)
+- moving look to other services (LibCal, LibGuides)
+- Testing and feedback
 
 ## Feedback
 - Additions? Ways to differentiate?
