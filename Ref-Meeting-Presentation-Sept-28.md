@@ -3,11 +3,9 @@
 
 ## Overview
 -  kicked off by Joe to Kelly in August and we've been working on it since.
-- Iniitial inspiration was http://libanswers.fiu.edu/
-- informed by jwu.edu
-- Aiming for simplicity and to make the FAQ process more intuitive 
--other library faq pages (which ones?)
-- using backend of libanswers system via apis
+- Initial inspiration was http://libanswers.fiu.edu/
+- heavily informed by jwu.edu
+- Aiming for simplicity and to make the FAQ process more intuitive, leverage backend of libanswers system via apis
 
 ## Features to highlight:
 - look/feel drawn from jwu.edu ("Browse button, header/footer, image, fonts and colors)
