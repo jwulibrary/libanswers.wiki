@@ -8,7 +8,21 @@
 - ie. Quick answers to ‘real-world’ish questions? Tutorials?
 
 - Come up with topic areas 
-- Come up with navigation bar
+- Come up with navigation bar...keep it as it is?
+- TODO: Make FAQ pages for each item. 
+- Possible description/Title:
+"Quick Answers to Real-World Questions"?
+
+
 
 ### Other ideas
 - move hours to header?
+
+
+### Usability Qs
+- Header Menu items
+
+
+### New pages for FAQ
+- general contact, 
+
