@@ -7,5 +7,8 @@
 - What are the parameters of this service?
 - ie. Quick answers to ‘real-world’ish questions? Tutorials?
 
+- Come up with topic areas 
+- Come up with navigation bar
+
 ### Other ideas
 - move hours to header?
