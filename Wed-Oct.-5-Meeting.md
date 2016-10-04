@@ -26,3 +26,5 @@
 ### New pages for FAQ
 - general contact, 
 
+### Naming of site?
+- DIY, About, Question-mark,  How-to, FAQ, "How do I...?"
