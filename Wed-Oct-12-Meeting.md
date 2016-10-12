@@ -1,8 +1,20 @@
 ## Discussed at Last meeting
 
 ## Progress from last time
+- Added lots of stuff to the board (for header menu nav, etc.)
+- Style changes to mimic new JWU.edu look (it changed again,right???)
+- Added some features to header menu to accommodate possible new links, added hours
 
 ## Agenda
+- Discuss header menu (text, icons, etc.)
 
 
 ## For next time
+- Add items to header, make  links functional
+
+
+## Unfiled todo
+- Style subpages
+- Figure out if we have a Text Heading/Page title
+- FInalize a title
+- Get some stock photos for topic boxes?
