@@ -16,6 +16,7 @@
 ## For next time
 - Add items to header, add href/urls make links functional 
 - add more links too?
+- FInd appropriate icons (http://getbootstrap.com/components/  and )
 - Start thinking about usability testing (Personas? Goals? )
 - Start building a sandbox for subpages
 
