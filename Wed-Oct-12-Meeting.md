@@ -1,4 +1,4 @@
-## Discussed at Last meeting
+
 
 ## Progress from last time
 - Added lots of stuff to the board (for header menu nav, etc.)
