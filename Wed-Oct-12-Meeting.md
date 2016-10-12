@@ -43,6 +43,6 @@
 ### September  26
 ![Early Screenshot](https://github.com/jwulibrary/libanswers/blob/development/screenshots/libanswers content_ss2.PNG)
 ### September  27
-![Early Screenshot](https://github.com/jwulibrary/libanswers/blob/development/screenshots/libanswers-screenshot-9_27_16.PNG)
+![Early Screenshot](https://github.com/jwulibrary/libanswers/blob/development/screenshots/libanswers content_ss3_9-27-16.PNG)
 ### October 12
 ![Early Screenshot](https://github.com/jwulibrary/libanswers/blob/development/screenshots/libanswers-screenshot-10_12_16.PNG)
