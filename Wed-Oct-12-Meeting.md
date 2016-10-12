@@ -38,3 +38,7 @@
 ![Early Screenshot](https://github.com/jwulibrary/libanswers/blob/development/screenshots/faq-screenshot-mockup.PNG)
 ### September 8
 ![Early Screenshot](https://github.com/jwulibrary/libanswers/blob/development/screenshots/new-faq-screenshot-mockupweek2.PNG)
+### September 13
+![Early Screenshot](https://github.com/jwulibrary/libanswers/blob/development/screenshots/faq-screenshot-mockup_9_13.PNG)
+### September  26
+![Early Screenshot](https://github.com/jwulibrary/libanswers/blob/development/screenshots/libanswers content_ss2.PNG)
