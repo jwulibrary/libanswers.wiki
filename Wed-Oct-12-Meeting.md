@@ -9,7 +9,7 @@
 ## Agenda
 - Discuss header menu (text, icons, etc.)
 - User Testing prep?
-- Symbol shopping (glypicons, font-awesome ,etc) 
+- Symbol shopping (glypicons, font-awesome ,etc, see what JWU as well as other libraries use) 
 
 ## For next time
 - Add items to header, make  links functional
