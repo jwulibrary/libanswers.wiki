@@ -2,12 +2,14 @@
 
 ## Progress from last time
 - Added lots of stuff to the board (for header menu nav, etc.)
+- Benchmarking/research from other libraries
 - Style changes to mimic new JWU.edu look (it changed again,right???)
 - Added some features to header menu to accommodate possible new links, added hours
 
 ## Agenda
 - Discuss header menu (text, icons, etc.)
-
+- User Testing prep?
+- Symbol shopping (glypicons, font-awesome ,etc) 
 
 ## For next time
 - Add items to header, make  links functional
