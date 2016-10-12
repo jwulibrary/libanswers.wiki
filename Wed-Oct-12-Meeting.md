@@ -11,6 +11,9 @@
 
 ## For next time
 - Add items to header, make  links functional
+- Start thinking about usability testing
+- Start building a sandbox for subpages
+- Think about what we can track
 
 
 ## Unfiled todo
