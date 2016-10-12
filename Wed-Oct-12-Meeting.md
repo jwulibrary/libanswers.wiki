@@ -11,12 +11,14 @@
 - User Testing prep?
 - Symbol shopping (glypicons, font-awesome ,etc, see what JWU as well as other libraries use) 
 - Look at data
+- Think about what we can track
 
 ## For next time
-- Add items to header, make  links functional
+- Add items to header, add href/urls make links functional 
+- add more links too?
 - Start thinking about usability testing (Personas? Goals? )
 - Start building a sandbox for subpages
-- Think about what we can track
+
 
 
 ## Unfiled todo
