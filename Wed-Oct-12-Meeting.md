@@ -32,3 +32,9 @@
 - http://uiwriting.tumblr.com/
 - http://tympanus.net/Development/MinimalForm/
 - http://www.awwwards.com/ux-design-blog-and-resources-to-follow-religiously.html
+
+## Screenshot gallery 
+### September 1
+![Early Screenshot](https://github.com/jwulibrary/libanswers/blob/development/screenshots/faq-screenshot-mockup.PNG)
+### September 8
+![Early Screenshot](https://github.com/jwulibrary/libanswers/blob/development/screenshots/new-faq-screenshot-mockupweek2.PNG)
