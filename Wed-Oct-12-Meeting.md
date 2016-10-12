@@ -41,13 +41,13 @@
 
 ## NAV TO HIGHLIGHT FROM ANALYTICS
 ### CONTENT FROM ANALYTICS WITH LOTS OF HITS
-LibraryFAQ: What's the difference between a research article and a review article?
-Q. What's the difference between a research article and a review article? - LibAnswers
-LibraryFAQ: How can I contact a library staff member?
-LibraryFAQ: How do I login to the library databases from off campus?
-LibraryFAQ: What is InterLibrary Loan (ILL)? Who can use it? How do I submit an ILL request? Does it cost anything?
-LibraryFAQ: What's the Text a Librarian number?
-LibraryFAQ: What's my library barcode number and where do I find it?
+- LibraryFAQ: What's the difference between a research article and a review article?
+- Q. What's the difference between a research article and a review article? - LibAnswers
+- LibraryFAQ: How can I contact a library staff member?
+- LibraryFAQ: How do I login to the library databases from off campus?
+- LibraryFAQ: What is InterLibrary Loan (ILL)? Who can use it? How do I submit an ILL request? Does it cost anything?
+- LibraryFAQ: What's the Text a Librarian number?
+- LibraryFAQ: What's my library barcode number and where do I find it?
 
 ### CONTENT WE DON'T HAVE THAT WE NEED NAV FOR
 - Faculty Page
