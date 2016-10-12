@@ -10,10 +10,11 @@
 - Discuss header menu (text, icons, etc.)
 - User Testing prep?
 - Symbol shopping (glypicons, font-awesome ,etc, see what JWU as well as other libraries use) 
+- Look at data
 
 ## For next time
 - Add items to header, make  links functional
-- Start thinking about usability testing
+- Start thinking about usability testing (Personas? Goals? )
 - Start building a sandbox for subpages
 - Think about what we can track
 
@@ -23,7 +24,11 @@
 - Figure out if we have a Text Heading/Page title
 - FInalize a title
 - Get some stock photos for topic boxes?
+- WOrk on the form (I don't like it)
 
 
 ## Useful reading
 - https://www.smashingmagazine.com/2012/03/the-elements-of-navigation/
+- http://uiwriting.tumblr.com/
+- http://tympanus.net/Development/MinimalForm/
+- http://www.awwwards.com/ux-design-blog-and-resources-to-follow-religiously.html
